@@ -143,8 +143,8 @@ function Article({ page, anchor }: { page: DocPage; anchor?: string }) {
     {page.id === 'overview' && <OverviewCards />}
     {page.materials && <div className="materials">{page.materials.map(({ label, href }) =>
       <Button key={href} asChild variant="outline" size="sm">
-        <a href={href} download={href.startsWith('/materials/') || undefined}>
-          {href.startsWith('/materials/') ? <Download /> : <ChartNoAxesColumn />}{label}
+        <a href={href} download={href.startsWith('materials/') || undefined}>
+          {href.startsWith('materials/') ? <Download /> : <ChartNoAxesColumn />}{label}
         </a>
       </Button>)}</div>}
     {isDashboard ? <Suspense fallback={<p role="status">Загружаем графики…</p>}>
