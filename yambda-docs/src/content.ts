@@ -9,7 +9,6 @@ import hypothesisEvidence from './content/main-hypothesis-evidence.md?raw'
 import hypothesisAB from './content/main-hypothesis-ab.md?raw'
 import hypothesisML from './content/main-hypothesis-ml.md?raw'
 
-export const dashboardUrl = 'https://yambda-music-research.nikass-0210.chatgpt.site'
 export const datasetUrl = 'https://huggingface.co/datasets/yandex/yambda'
 
 export function headingId(title: string) {
@@ -271,7 +270,7 @@ ${experiments.map((experiment) => `| [${experiment.title}](#${experiment.id}) | 
     title: 'Как читать дашборд',
     description: 'Обзор для аналитика или продуктовой команды, изучающих привычки слушателей.',
     section: 'overview',
-    materials: [{label:'Открыть прежний дашборд',href:dashboardUrl}],
+    materials: [{label:'Открыть дашборд',href:'#hypothesis-dashboard'}],
     content: `## Что показывает дашборд
 
 - Доля треков из исторического топ-1% в следующих периодах у групп с разными привычками.
