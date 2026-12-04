@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "buckets": 37626743.0,
+    "multi_buckets": 4115565.0,
+    "events_multi": 12956034.0,
+    "multi_track_buckets": 3999509.0,
+    "events_multi_track": 12665225.0,
+    "max_events_in_bucket": 163.0,
+    "buckets_ge10": 145590.0
+  },
+  "parts": [
+    {
+      "category": "same_time",
+      "events": 12956034.0,
+      "rec": 4336955.0,
+      "good": 5495498.0,
+      "zero": 2598310.0,
+      "good_pct": 42.42,
+      "zero_pct": 20.05,
+      "rec_pct": 33.47
+    },
+    {
+      "category": "unique_time",
+      "events": 33511178.0,
+      "rec": 18126600.0,
+      "good": 23874893.0,
+      "zero": 862970.0,
+      "good_pct": 71.24,
+      "zero_pct": 2.58,
+      "rec_pct": 54.09
+    }
+  ],
+  "source": [
+    {
+      "category": "same_time",
+      "rec_n": 4336955.0,
+      "rec_good": 1740677.0,
+      "rec_good_pct": 40.14,
+      "org_n": 8619079.0,
+      "org_good": 3754821.0,
+      "org_good_pct": 43.56
+    },
+    {
+      "category": "unique_time",
+      "rec_n": 18126600.0,
+      "rec_good": 13547407.0,
+      "rec_good_pct": 74.74,
+      "org_n": 15384578.0,
+      "org_good": 10327486.0,
+      "org_good_pct": 67.13
+    }
+  ],
+  "paired_users": {
+    "users": 7995.0,
+    "single_pct": 65.45527389003446,
+    "multi_pct": 42.66426901765367
+  }
+}

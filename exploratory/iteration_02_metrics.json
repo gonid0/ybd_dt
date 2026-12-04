@@ -1,0 +1,122 @@
+{
+  "windows": [
+    {
+      "category": "0–10%",
+      "pairs": 1661916,
+      "any1": 6.679,
+      "any7": 11.676,
+      "any30": 24.635,
+      "org1": 0.851,
+      "org7": 2.048,
+      "org30": 4.154
+    },
+    {
+      "category": "11–50%",
+      "pairs": 734480,
+      "any1": 7.946,
+      "any7": 13.688,
+      "any30": 27.092,
+      "org1": 1.807,
+      "org7": 3.874,
+      "org30": 6.517
+    },
+    {
+      "category": ">50%",
+      "pairs": 4455404,
+      "any1": 5.537,
+      "any7": 15.658,
+      "any30": 41.577,
+      "org1": 1.213,
+      "org7": 3.249,
+      "org30": 6.818
+    }
+  ],
+  "history": [
+    {
+      "category": "0–10%",
+      "history": "first_observed",
+      "pairs": 1313930,
+      "organic_returns": 20708,
+      "organic_pct": 1.576
+    },
+    {
+      "category": "0–10%",
+      "history": "seen_before",
+      "pairs": 347986,
+      "organic_returns": 13326,
+      "organic_pct": 3.829
+    },
+    {
+      "category": "11–50%",
+      "history": "first_observed",
+      "pairs": 599840,
+      "organic_returns": 21901,
+      "organic_pct": 3.651
+    },
+    {
+      "category": "11–50%",
+      "history": "seen_before",
+      "pairs": 134640,
+      "organic_returns": 6551,
+      "organic_pct": 4.866
+    },
+    {
+      "category": ">50%",
+      "history": "first_observed",
+      "pairs": 3464307,
+      "organic_returns": 94106,
+      "organic_pct": 2.716
+    },
+    {
+      "category": ">50%",
+      "history": "seen_before",
+      "pairs": 991097,
+      "organic_returns": 50672,
+      "organic_pct": 5.113
+    }
+  ],
+  "candidates": 6864696,
+  "ambiguous_starts": 12896,
+  "candidate_users": 8278,
+  "categories": [
+    {
+      "category": "0–10%",
+      "pairs": 1661916,
+      "users": 8086,
+      "any_returns": 194039,
+      "organic_returns": 34034,
+      "any_pct": 11.676,
+      "organic_pct": 2.048
+    },
+    {
+      "category": "11–50%",
+      "pairs": 734480,
+      "users": 7982,
+      "any_returns": 100539,
+      "organic_returns": 28452,
+      "any_pct": 13.688,
+      "organic_pct": 3.874
+    },
+    {
+      "category": ">50%",
+      "pairs": 4455404,
+      "users": 8031,
+      "any_returns": 697634,
+      "organic_returns": 144778,
+      "any_pct": 15.658,
+      "organic_pct": 3.249
+    }
+  ],
+  "paired": {
+    "users": 7260,
+    "organic_low_mean": 2.552,
+    "organic_high_mean": 5.422,
+    "any_low_mean": 11.781,
+    "any_high_mean": 16.548,
+    "organic_difference_pp": 2.87,
+    "organic_difference_bootstrap_95_ci_pp": [
+      2.696,
+      3.048
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "coverage": [
+    {
+      "period": "after",
+      "mapped": 26868186.0,
+      "total": 26872751.0
+    },
+    {
+      "period": "before",
+      "mapped": 19590733.0,
+      "total": 19594461.0
+    }
+  ],
+  "users": 6013,
+  "correlation": 0.7104,
+  "groups": [
+    {
+      "group": 1,
+      "users": 1504,
+      "before_mean_pct": 9.02,
+      "after_mean_pct": 11.27,
+      "before_median_pct": 9.23,
+      "after_median_pct": 10.28,
+      "artists_before_median": 744.0,
+      "artists_after_median": 713.5,
+      "events_before_median": 3584.0,
+      "events_after_median": 3674.5,
+      "after_listen_gt50_user_mean_pct": 67.17
+    },
+    {
+      "group": 2,
+      "users": 1503,
+      "before_mean_pct": 13.88,
+      "after_mean_pct": 15.41,
+      "before_median_pct": 13.83,
+      "after_median_pct": 14.26,
+      "artists_before_median": 503.0,
+      "artists_after_median": 527.0,
+      "events_before_median": 2733.0,
+      "events_after_median": 3010.0,
+      "after_listen_gt50_user_mean_pct": 64.82
+    },
+    {
+      "group": 3,
+      "users": 1503,
+      "before_mean_pct": 19.6,
+      "after_mean_pct": 19.88,
+      "before_median_pct": 19.35,
+      "after_median_pct": 18.36,
+      "artists_before_median": 362.0,
+      "artists_after_median": 395.0,
+      "events_before_median": 2054.0,
+      "events_after_median": 2573.0,
+      "after_listen_gt50_user_mean_pct": 64.2
+    },
+    {
+      "group": 4,
+      "users": 1503,
+      "before_mean_pct": 39.07,
+      "after_mean_pct": 31.57,
+      "before_median_pct": 33.03,
+      "after_median_pct": 27.46,
+      "artists_before_median": 186.0,
+      "artists_after_median": 246.0,
+      "events_before_median": 1109.0,
+      "events_after_median": 1776.0,
+      "after_listen_gt50_user_mean_pct": 63.39
+    }
+  ],
+  "higher_activity_users": 5399,
+  "higher_activity_correlation": 0.7377,
+  "max_mass_error": 0.0
+}

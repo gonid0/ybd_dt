@@ -1,0 +1,106 @@
+{
+  "verify_7_checked": 5087,
+  "verify_7_mismatches": 0,
+  "paired_sql_users": 379,
+  "paired_sql_difference": 0.09516651620596589,
+  "same_channel_ties": [
+    [
+      0,
+      258497,
+      33672
+    ],
+    [
+      1,
+      148843,
+      32933
+    ]
+  ],
+  "max_timestamp": 26000000,
+  "end": 23328000,
+  "sample": "hash(uid)%20=0",
+  "candidates": 407348,
+  "ambiguous": 1259,
+  "invalid_channel": 0,
+  "rows": [
+    {
+      "channel": 0,
+      "depth": "0-10",
+      "n": 71533,
+      "users": 389,
+      "any1": 3787,
+      "any7": 6770,
+      "any30": 13769,
+      "org1": 471,
+      "org7": 924,
+      "org30": 1646
+    },
+    {
+      "channel": 0,
+      "depth": "10-50",
+      "n": 28977,
+      "users": 384,
+      "any1": 2064,
+      "any7": 3627,
+      "any30": 6584,
+      "org1": 559,
+      "org7": 1033,
+      "org30": 1492
+    },
+    {
+      "channel": 0,
+      "depth": ">50",
+      "n": 157661,
+      "users": 380,
+      "any1": 7337,
+      "any7": 23136,
+      "any30": 59322,
+      "org1": 1704,
+      "org7": 3886,
+      "org30": 7500
+    },
+    {
+      "channel": 1,
+      "depth": "0-10",
+      "n": 53354,
+      "users": 411,
+      "any1": 6912,
+      "any7": 9607,
+      "any30": 12913,
+      "org1": 2752,
+      "org7": 4007,
+      "org30": 5634
+    },
+    {
+      "channel": 1,
+      "depth": "10-50",
+      "n": 21947,
+      "users": 405,
+      "any1": 3248,
+      "any7": 4629,
+      "any30": 6093,
+      "org1": 1708,
+      "org7": 2637,
+      "org30": 3542
+    },
+    {
+      "channel": 1,
+      "depth": ">50",
+      "n": 72617,
+      "users": 404,
+      "any1": 10146,
+      "any7": 18227,
+      "any30": 28498,
+      "org1": 7737,
+      "org7": 13617,
+      "org30": 19911
+    }
+  ],
+  "paired_users": 379,
+  "paired_difference_organic_minus_rec": 0.09516651620596592,
+  "paired_ci": [
+    0.07881589135194765,
+    0.10992432318253714
+  ],
+  "checked_pairs": 406089,
+  "mismatches": 0
+}

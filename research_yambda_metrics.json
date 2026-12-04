@@ -1,0 +1,175 @@
+{
+  "info": {
+    "n": 47790449,
+    "users": 10000,
+    "items": 934057,
+    "tmin": 0,
+    "tmax": 26000000,
+    "bad_tick": 0
+  },
+  "mapping": {
+    "artist": {
+      "items": 934057,
+      "matched_items": 928450,
+      "distinct_entities": 147626,
+      "links": 928796
+    },
+    "album": {
+      "items": 934057,
+      "matched_items": 901807,
+      "distinct_entities": 482851,
+      "links": 1371890
+    }
+  },
+  "reversals": [
+    {
+      "event_type": "dislike",
+      "total": 107776,
+      "users": 5951,
+      "tied_starts": 11527,
+      "eligible": 96243,
+      "n5": 275,
+      "n30": 568,
+      "n60": 654,
+      "n300": 761,
+      "users60": 419,
+      "n_check": 761
+    },
+    {
+      "event_type": "like",
+      "total": 881456,
+      "users": 8283,
+      "tied_starts": 31789,
+      "eligible": 849654,
+      "n5": 1626,
+      "n30": 3646,
+      "n60": 4815,
+      "n300": 7677,
+      "users60": 2252,
+      "n_check": 7677
+    },
+    {
+      "event_type": "undislike",
+      "total": 21033,
+      "users": 2911,
+      "tied_starts": 7105,
+      "eligible": 13928,
+      "n5": 46,
+      "n30": 134,
+      "n60": 165,
+      "n300": 194,
+      "users60": 88,
+      "n_check": 194
+    },
+    {
+      "event_type": "unlike",
+      "total": 312972,
+      "users": 6406,
+      "tied_starts": 35296,
+      "eligible": 277671,
+      "n5": 927,
+      "n30": 1820,
+      "n60": 2139,
+      "n300": 3188,
+      "users60": 1146,
+      "n_check": 3188
+    }
+  ],
+  "ties": {
+    "ambiguous_key_times": 22656,
+    "users": 4585
+  },
+  "popsummary": {
+    "train_tracks": 739583,
+    "train_listens": 34286453.0,
+    "users_any": 8285,
+    "eligible": 7513,
+    "all_test_rec_listens": 5850355.0
+  },
+  "segments": [
+    {
+      "quartile": 1,
+      "users": 1879,
+      "listens": 1684592.0,
+      "mean_head_share": 14.81,
+      "median_head_share": 15.47,
+      "completion_event_weighted": 71.9,
+      "completion_user_weighted": 67.69,
+      "unseen_event_pct": 12.12,
+      "avg_n": 896.5
+    },
+    {
+      "quartile": 2,
+      "users": 1878,
+      "listens": 1666033.0,
+      "mean_head_share": 34.99,
+      "median_head_share": 35.29,
+      "completion_event_weighted": 67.61,
+      "completion_user_weighted": 64.4,
+      "unseen_event_pct": 9.36,
+      "avg_n": 887.1
+    },
+    {
+      "quartile": 3,
+      "users": 1878,
+      "listens": 1490588.0,
+      "mean_head_share": 52.96,
+      "median_head_share": 52.94,
+      "completion_event_weighted": 65.29,
+      "completion_user_weighted": 60.96,
+      "unseen_event_pct": 7.61,
+      "avg_n": 793.7
+    },
+    {
+      "quartile": 4,
+      "users": 1878,
+      "listens": 1003448.0,
+      "mean_head_share": 75.41,
+      "median_head_share": 73.83,
+      "completion_event_weighted": 66.92,
+      "completion_user_weighted": 61.86,
+      "unseen_event_pct": 5.07,
+      "avg_n": 534.3
+    }
+  ],
+  "condition": [
+    {
+      "popularity": "other",
+      "listens": 2963286,
+      "users": 8008,
+      "completion_pct": 69.43
+    },
+    {
+      "popularity": "top1pct",
+      "listens": 2361781,
+      "users": 8067,
+      "completion_pct": 66.97
+    },
+    {
+      "popularity": "unseen",
+      "listens": 525288,
+      "users": 7325,
+      "completion_pct": 65.84
+    }
+  ],
+  "novelty": [
+    {
+      "kind": "not_seen_before_split",
+      "listens": 3243590,
+      "users": 8258,
+      "completion_pct": 66.62
+    },
+    {
+      "kind": "seen_before_split",
+      "listens": 2606765,
+      "users": 6708,
+      "completion_pct": 69.97
+    }
+  ],
+  "tie_types": {
+    "dislike_undislike_groups": 2729,
+    "dislike_undislike_users": 1059,
+    "like_unlike_groups": 19943,
+    "like_unlike_users": 4320
+  }
+}

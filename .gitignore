@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+.env.*
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.log
+spill/
+database/yambda-build-*/
+experiments/07_skip_similarity/track_ids.txt
+iteration_*_users.csv
+research_user_segments.csv

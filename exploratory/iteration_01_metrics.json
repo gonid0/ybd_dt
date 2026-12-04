@@ -1,0 +1,237 @@
+{
+  "main": {
+    "minimum_per_period": 20,
+    "definition": "head",
+    "users": 5947,
+    "correlation": 0.8008,
+    "groups": [
+      {
+        "group": 1,
+        "users": 1487,
+        "median_share_before": 15.0,
+        "mean_share_before": 14.45,
+        "mean_share_after": 15.1,
+        "median_share_after": 13.14,
+        "mean_good_after": 68.92,
+        "mean_good50_after": 69.07,
+        "mean_unseen_after": 24.33,
+        "listens_before": 1378224,
+        "listens_after": 1453043
+      },
+      {
+        "group": 2,
+        "users": 1487,
+        "median_share_before": 35.42,
+        "mean_share_before": 35.41,
+        "mean_share_after": 28.43,
+        "median_share_after": 27.36,
+        "mean_good_after": 64.92,
+        "mean_good50_after": 65.08,
+        "mean_unseen_after": 20.61,
+        "listens_before": 1251537,
+        "listens_after": 1357052
+      },
+      {
+        "group": 3,
+        "users": 1487,
+        "median_share_before": 53.6,
+        "mean_share_before": 53.75,
+        "mean_share_after": 41.94,
+        "median_share_after": 41.62,
+        "mean_good_after": 63.72,
+        "mean_good50_after": 63.86,
+        "mean_unseen_after": 18.18,
+        "listens_before": 1290269,
+        "listens_after": 1369977
+      },
+      {
+        "group": 4,
+        "users": 1486,
+        "median_share_before": 74.48,
+        "mean_share_before": 75.73,
+        "mean_share_after": 57.38,
+        "median_share_after": 58.4,
+        "mean_good_after": 63.16,
+        "mean_good50_after": 63.3,
+        "mean_unseen_after": 15.64,
+        "listens_before": 798948,
+        "listens_after": 1016042
+      }
+    ],
+    "q4_minus_q1_future_pp": 42.28,
+    "bootstrap_95_ci_pp": [
+      41.29,
+      43.26
+    ]
+  },
+  "sensitivity_100": {
+    "minimum_per_period": 100,
+    "definition": "head",
+    "users": 4700,
+    "correlation": 0.8498,
+    "groups": [
+      {
+        "group": 1,
+        "users": 1175,
+        "median_share_before": 14.8,
+        "mean_share_before": 14.21,
+        "mean_share_after": 13.86,
+        "median_share_after": 12.77,
+        "mean_good_after": 70.22,
+        "mean_good50_after": 70.36,
+        "mean_unseen_after": 24.11,
+        "listens_before": 1290528,
+        "listens_after": 1354921
+      },
+      {
+        "group": 2,
+        "users": 1175,
+        "median_share_before": 34.29,
+        "mean_share_before": 34.3,
+        "mean_share_after": 27.23,
+        "median_share_after": 26.34,
+        "mean_good_after": 66.05,
+        "mean_good50_after": 66.21,
+        "mean_unseen_after": 20.24,
+        "listens_before": 1157339,
+        "listens_after": 1241871
+      },
+      {
+        "group": 3,
+        "users": 1175,
+        "median_share_before": 51.86,
+        "mean_share_before": 51.86,
+        "mean_share_after": 39.98,
+        "median_share_after": 39.52,
+        "mean_good_after": 65.66,
+        "mean_good50_after": 65.8,
+        "mean_unseen_after": 18.35,
+        "listens_before": 1187275,
+        "listens_after": 1262436
+      },
+      {
+        "group": 4,
+        "users": 1175,
+        "median_share_before": 71.63,
+        "mean_share_before": 72.88,
+        "mean_share_after": 56.46,
+        "median_share_after": 57.09,
+        "mean_good_after": 64.94,
+        "mean_good50_after": 65.08,
+        "mean_unseen_after": 15.17,
+        "listens_before": 907137,
+        "listens_after": 1085501
+      }
+    ],
+    "q4_minus_q1_future_pp": 42.61,
+    "bootstrap_95_ci_pp": [
+      41.72,
+      43.57
+    ]
+  },
+  "sensitivity_top10": {
+    "minimum_per_period": 20,
+    "definition": "head10",
+    "users": 5947,
+    "correlation": 0.723,
+    "groups": [
+      {
+        "group": 1,
+        "users": 1487,
+        "median_share_before": 56.51,
+        "mean_share_before": 52.39,
+        "mean_share_after": 47.78,
+        "median_share_after": 47.91,
+        "mean_good_after": 65.31,
+        "mean_good50_after": 65.47,
+        "mean_unseen_after": 29.1,
+        "listens_before": 1191620,
+        "listens_after": 1322130
+      },
+      {
+        "group": 2,
+        "users": 1487,
+        "median_share_before": 77.47,
+        "mean_share_before": 77.07,
+        "mean_share_after": 64.65,
+        "median_share_after": 65.62,
+        "mean_good_after": 64.39,
+        "mean_good50_after": 64.55,
+        "mean_unseen_after": 21.15,
+        "listens_before": 1258000,
+        "listens_after": 1391001
+      },
+      {
+        "group": 3,
+        "users": 1487,
+        "median_share_before": 87.25,
+        "mean_share_before": 87.17,
+        "mean_share_after": 73.71,
+        "median_share_after": 75.35,
+        "mean_good_after": 65.45,
+        "mean_good50_after": 65.59,
+        "mean_unseen_after": 17.01,
+        "listens_before": 1313166,
+        "listens_after": 1400815
+      },
+      {
+        "group": 4,
+        "users": 1486,
+        "median_share_before": 94.56,
+        "mean_share_before": 94.74,
+        "mean_share_after": 82.19,
+        "median_share_after": 84.59,
+        "mean_good_after": 65.57,
+        "mean_good50_after": 65.7,
+        "mean_unseen_after": 11.49,
+        "listens_before": 956192,
+        "listens_after": 1082168
+      }
+    ],
+    "q4_minus_q1_future_pp": 34.41,
+    "bootstrap_95_ci_pp": [
+      33.35,
+      35.52
+    ]
+  },
+  "source_within_user": {
+    "users": 6637,
+    "rec_mean_user_pct": 62.0,
+    "organic_mean_user_pct": 60.48,
+    "mean_user_difference_pp": 1.53,
+    "median_user_difference_pp": 2.55
+  },
+  "periods_seconds": [
+    0,
+    15600000,
+    20800000,
+    26000000
+  ],
+  "users_any_both_periods": 6806,
+  "group_transition_counts": [
+    [
+      1106,
+      297,
+      57,
+      27
+    ],
+    [
+      312,
+      752,
+      363,
+      60
+    ],
+    [
+      51,
+      341,
+      720,
+      375
+    ],
+    [
+      18,
+      97,
+      347,
+      1024
+    ]
+  ]
+}

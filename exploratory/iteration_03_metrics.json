@@ -1,0 +1,101 @@
+{
+  "quality": [
+    {
+      "category": "all_unique_times",
+      "sessions": 1291583,
+      "listens": 14129905.0,
+      "good_session_pct": 70.20827693115154,
+      "good_event_pct": 83.22352485738581
+    },
+    {
+      "category": "has_same_time",
+      "sessions": 1142552,
+      "listens": 31912968.0,
+      "good_session_pct": 58.628517092340616,
+      "good_event_pct": 54.43907003572968
+    }
+  ],
+  "definitions": [
+    {
+      "sessions": 2719652.0,
+      "users": 9238.0,
+      "median_events": 9.0,
+      "p90_events": 39.0,
+      "single_sessions": 325259.0,
+      "median_span_seconds": 1115.0,
+      "mean_events": 17.08571979062027,
+      "minutes": 20
+    },
+    {
+      "sessions": 2452609.0,
+      "users": 9238.0,
+      "median_events": 10.0,
+      "p90_events": 44.0,
+      "single_sessions": 257880.0,
+      "median_span_seconds": 1365.0,
+      "mean_events": 18.94603338730307,
+      "minutes": 30
+    },
+    {
+      "sessions": 2065724.0,
+      "users": 9238.0,
+      "median_events": 12.0,
+      "p90_events": 52.0,
+      "single_sessions": 174582.0,
+      "median_span_seconds": 1875.0,
+      "mean_events": 22.49439518541683,
+      "minutes": 60
+    }
+  ],
+  "interior_sessions": 2434135,
+  "groups": [
+    {
+      "category": "1",
+      "sessions": 255661,
+      "users": 8604,
+      "listens": 255661.0,
+      "good_session_pct": 48.66131322337001,
+      "good_event_pct": 48.66131322337001,
+      "short_session_pct": 28.587856575699856,
+      "mean_span_minutes": 0.0
+    },
+    {
+      "category": "2–5",
+      "sessions": 508960,
+      "users": 8892,
+      "listens": 1731488.0,
+      "good_session_pct": 66.92330438542233,
+      "good_event_pct": 67.75264974403518,
+      "short_session_pct": 20.827009981139646,
+      "mean_span_minutes": 8.260628536623853
+    },
+    {
+      "category": "6–20",
+      "sessions": 991421,
+      "users": 9038,
+      "listens": 11544482.0,
+      "good_session_pct": 68.95081837998868,
+      "good_event_pct": 68.68755999619559,
+      "short_session_pct": 20.584122979067967,
+      "mean_span_minutes": 29.723913789734734
+    },
+    {
+      "category": "21+",
+      "sessions": 678093,
+      "users": 8799,
+      "listens": 32511242.0,
+      "good_session_pct": 63.12492843219618,
+      "good_event_pct": 61.22610757226685,
+      "short_session_pct": 27.245275449903218,
+      "mean_span_minutes": 104.95934013967657
+    }
+  ],
+  "paired": {
+    "users": 7347,
+    "short_good_mean": 64.27142980451657,
+    "long_good_mean": 63.78913652405918,
+    "difference_pp": -0.4822932804573907
+  },
+  "simultaneous_listen_groups": 4115565,
+  "simultaneous_listen_events": 12956034
+}

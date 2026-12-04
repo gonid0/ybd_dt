@@ -1,0 +1,86 @@
+{
+  "sample": "hash(uid) % 20 = 0",
+  "buckets_listens_retained_users": [
+    1832451,
+    2264104,
+    1625007,
+    453
+  ],
+  "analyses": {
+    "20": {
+      "independent_python_checked_users": 3,
+      "complete_blocks": 40401,
+      "complete_users": 435,
+      "matched_users": 335,
+      "low_blocks": 13370,
+      "high_blocks": 16388,
+      "low_short": 0.29603761694493197,
+      "high_short": 0.29257660686891745,
+      "difference": -0.0034610100760145666,
+      "ci95_normal": [
+        -0.019530849279271036,
+        0.012608829127241903
+      ],
+      "outcome_rec_low": 0.26616715895589454,
+      "outcome_rec_high": 0.7119241252371572,
+      "predictor_short_low": 0.30631767979484703,
+      "predictor_short_high": 0.29010214297769016,
+      "gap_seconds_quantiles": [
+        180.0,
+        585.0,
+        97600.0
+      ],
+      "discarded_tail_events": 8967
+    },
+    "50": {
+      "independent_python_checked_users": 3,
+      "complete_blocks": 22993,
+      "complete_users": 422,
+      "matched_users": 265,
+      "low_blocks": 5319,
+      "high_blocks": 7527,
+      "low_short": 0.2936566068324534,
+      "high_short": 0.2888962354695082,
+      "difference": -0.0047603713629449755,
+      "ci95_normal": [
+        -0.027472777171415927,
+        0.017952034445525976
+      ],
+      "outcome_rec_low": 0.2577850353877301,
+      "outcome_rec_high": 0.7418688300888089,
+      "predictor_short_low": 0.29475996028768575,
+      "predictor_short_high": 0.2802257121497405,
+      "gap_seconds_quantiles": [
+        180.0,
+        575.0,
+        90418.39999999932
+      ],
+      "discarded_tail_events": 15497
+    },
+    "100": {
+      "independent_python_checked_users": 3,
+      "complete_blocks": 13320,
+      "complete_users": 409,
+      "matched_users": 177,
+      "low_blocks": 1912,
+      "high_blocks": 3025,
+      "low_short": 0.2841766806320792,
+      "high_short": 0.2802780000987969,
+      "difference": -0.003898680533282381,
+      "ci95_normal": [
+        -0.032561246327864536,
+        0.024763885261299776
+      ],
+      "outcome_rec_low": 0.27920923873048537,
+      "outcome_rec_high": 0.7535739037806455,
+      "predictor_short_low": 0.2893610072825805,
+      "predictor_short_high": 0.27496872929372146,
+      "gap_seconds_quantiles": [
+        180.0,
+        605.0,
+        92050.8499999996
+      ],
+      "discarded_tail_events": 26607
+    }
+  }
+}

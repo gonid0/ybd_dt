@@ -1,0 +1,137 @@
+{
+  "quality": {
+    "n": 47790449,
+    "users": 10000,
+    "items": 934057,
+    "null_uid": 0,
+    "null_item": 0,
+    "null_time": 0,
+    "null_organic": 0,
+    "null_type": 0,
+    "min_ts": 0,
+    "max_ts": 26000000,
+    "bad_organic": 0
+  },
+  "events": [
+    {
+      "event_type": "dislike",
+      "is_organic": 0,
+      "n": 51788,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "dislike",
+      "is_organic": 1,
+      "n": 55988,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "like",
+      "is_organic": 0,
+      "n": 379255,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "like",
+      "is_organic": 1,
+      "n": 502201,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "listen",
+      "is_organic": 0,
+      "n": 22463555,
+      "ratio_present": 22463555,
+      "length_present": 22463555
+    },
+    {
+      "event_type": "listen",
+      "is_organic": 1,
+      "n": 24003657,
+      "ratio_present": 24003657,
+      "length_present": 24003657
+    },
+    {
+      "event_type": "undislike",
+      "is_organic": 0,
+      "n": 2324,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "undislike",
+      "is_organic": 1,
+      "n": 18709,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "unlike",
+      "is_organic": 0,
+      "n": 16531,
+      "ratio_present": 0,
+      "length_present": 0
+    },
+    {
+      "event_type": "unlike",
+      "is_organic": 1,
+      "n": 296441,
+      "ratio_present": 0,
+      "length_present": 0
+    }
+  ],
+  "listen": {
+    "n": 46467212,
+    "mean_ratio": 64.75948630186808,
+    "median_ratio": 100.0,
+    "ratio_q": [
+      1.0,
+      7.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "over_50": 29370391,
+    "over_100": 218145,
+    "zero_ratio": 3461280,
+    "median_length": 200.0,
+    "zero_length": 0
+  },
+  "completion": [
+    {
+      "is_organic": 0,
+      "n": 22463555,
+      "mean_ratio": 69.60537519551113,
+      "over_50": 15288084
+    },
+    {
+      "is_organic": 1,
+      "n": 24003657,
+      "mean_ratio": 60.22451516450181,
+      "over_50": 14082307
+    }
+  ],
+  "user_quantiles": {
+    "0.0": 11.0,
+    "0.1": 142.9000000000001,
+    "0.25": 687.0,
+    "0.5": 2653.5,
+    "0.75": 6856.5,
+    "0.9": 12865.2,
+    "0.99": 24140.100000000002,
+    "1.0": 27699.0
+  },
+  "item_quantiles": {
+    "0.0": 1.0,
+    "0.5": 3.0,
+    "0.9": 58.0,
+    "0.99": 945.0,
+    "1.0": 42960.0
+  },
+  "top_1pct_item_share": 0.5006038758916034,
+  "one_event_items": 339676
+}

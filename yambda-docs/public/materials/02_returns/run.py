@@ -1,0 +1,22 @@
+import duckdb,json,numpy as np
+from pathlib import Path
+p=Path('experiments/02_returns'); c=duckdb.connect(); c.execute("SET threads=2; SET memory_limit='1GB'; SET preserve_insertion_order=false; SET temp_directory='experiments/02_returns/spill'")
+c.execute("CREATE TEMP TABLE e AS SELECT uid,item_id,timestamp,is_organic,played_ratio_pct FROM 'yambda_50m_flat.parquet' WHERE event_type='listen' AND hash(uid)%20=0")
+max_t=c.execute("SELECT max(timestamp) FROM 'yambda_50m_flat.parquet'").fetchone()[0]; end=min(270*86400,max_t-30*86400)
+c.execute(f'''CREATE TEMP TABLE b AS SELECT uid,item_id,timestamp,count(*) n,min(is_organic) channel,max(is_organic) max_channel,min(played_ratio_pct) pct,bool_or(is_organic=1 AND played_ratio_pct>50) org FROM e WHERE timestamp<={end+30*86400} GROUP BY 1,2,3''')
+c.execute(f'''CREATE TEMP TABLE s AS WITH x AS (SELECT *,row_number() OVER(PARTITION BY uid,item_id ORDER BY timestamp) rn,lead(timestamp) OVER w nt,min(timestamp) FILTER(WHERE org) OVER(PARTITION BY uid,item_id ORDER BY timestamp ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING) ot FROM b WINDOW w AS(PARTITION BY uid,item_id ORDER BY timestamp)) SELECT *,CASE WHEN pct<=10 THEN '0-10' WHEN pct<=50 THEN '10-50' WHEN pct>50 THEN '>50' ELSE 'unknown' END depth FROM x WHERE rn=1 AND timestamp BETWEEN {60*86400} AND {end}''')
+c.execute('CREATE TEMP TABLE o AS SELECT * FROM s WHERE n=1 AND channel IN (0,1)')
+raw=c.execute('SELECT count(*),count(*) FILTER(WHERE n>1),count(*) FILTER(WHERE n=1 AND channel NOT IN (0,1)) FROM s').fetchone()
+cols=','.join(f"count(*) FILTER(WHERE {col}<=timestamp+{d}*86400) {name}{d}" for name,col in [('any','nt'),('org','ot')] for d in [1,7,30])
+rows=c.execute(f'SELECT channel,depth,count(*) n,count(distinct uid) users,{cols} FROM o GROUP BY 1,2 ORDER BY 1,2').fetchdf().to_dict('records')
+for r in rows:
+ assert r['any1']<=r['any7']<=r['any30']<=r['n'] and r['org1']<=r['org7']<=r['org30'] and all(r[f'org{d}']<=r[f'any{d}'] for d in [1,7,30])
+u=c.execute('SELECT uid,channel,count(*) n,count(*) FILTER(WHERE nt<=timestamp+604800) k FROM o GROUP BY 1,2').fetchdf(); piv=u.pivot(index='uid',columns='channel',values=['n','k']).dropna(); diff=(piv['k'][1]/piv['n'][1]-piv['k'][0]/piv['n'][0]).to_numpy(); rng=np.random.default_rng(42); boot=[rng.choice(diff,len(diff),replace=True).mean() for _ in range(2000)]
+# Independent explicit JOIN checks for deterministic 1/10 of sample users.
+check=c.execute('''SELECT count(*) FROM (SELECT o.uid,o.item_id,o.timestamp,o.nt,min(e.timestamp) jt FROM o LEFT JOIN e ON o.uid=e.uid AND o.item_id=e.item_id AND e.timestamp>o.timestamp AND e.timestamp<=o.timestamp+30*86400 WHERE hash(o.uid)%10=0 GROUP BY 1,2,3,4 HAVING coalesce(o.nt<=o.timestamp+30*86400,false) != (jt IS NOT NULL))''').fetchone()[0]; assert check==0
+checked=c.execute('SELECT count(*) FROM o WHERE hash(uid)%10=0').fetchone()[0]
+verify=c.execute('''SELECT count(*) checked,count(*) FILTER(WHERE coalesce(o.nt<=o.timestamp+604800,false) != (j.jt IS NOT NULL)) mismatches FROM o LEFT JOIN (SELECT o.uid,o.item_id,min(e.timestamp) jt FROM o JOIN e ON o.uid=e.uid AND o.item_id=e.item_id AND e.timestamp>o.timestamp AND e.timestamp<=o.timestamp+604800 WHERE hash(o.item_id)%100=0 GROUP BY 1,2) j USING(uid,item_id) WHERE hash(o.item_id)%100=0''').fetchone(); assert verify[1]==0
+alt=c.execute('''SELECT channel,count(*) n,count(*) FILTER(WHERE nt<=timestamp+604800) k FROM s WHERE channel=max_channel AND channel IN (0,1) GROUP BY 1 ORDER BY 1''').fetchall()
+independent=c.execute('''WITH rates AS (SELECT uid,channel,avg(CASE WHEN nt<=timestamp+604800 THEN 1.0 ELSE 0.0 END) rate FROM o GROUP BY 1,2), paired AS (SELECT uid,max(rate) FILTER(WHERE channel=1) org,max(rate) FILTER(WHERE channel=0) rec FROM rates GROUP BY 1 HAVING count(*)=2) SELECT count(*),avg(org-rec) FROM paired''').fetchone(); assert independent[0]==len(diff) and abs(independent[1]-diff.mean())<1e-10
+res={'verify_7_checked':verify[0],'verify_7_mismatches':verify[1],'paired_sql_users':independent[0],'paired_sql_difference':independent[1],'same_channel_ties':alt,'max_timestamp':max_t,'end':end,'sample':'hash(uid)%20=0','candidates':raw[0],'ambiguous':raw[1],'invalid_channel':raw[2],'rows':rows,'paired_users':len(diff),'paired_difference_organic_minus_rec':float(diff.mean()),'paired_ci':np.quantile(boot,[.025,.975]).tolist(),'checked_pairs':checked,'mismatches':check}
+(p/'aggregates.json').write_text(json.dumps(res,ensure_ascii=False,indent=2,default=int)); print(json.dumps(res,ensure_ascii=False,default=int))

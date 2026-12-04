@@ -1,0 +1,33 @@
+{
+  "users": 4822,
+  "pearson": 0.01697355012540475,
+  "later_windows_pearson": 0.017122496689122673,
+  "top10_before_pearson": -0.005174104229172453,
+  "spearman": 0.012256902134770903,
+  "bootstrap_95": [
+    -0.012538215184384183,
+    0.0453239219478757
+  ],
+  "mean_artist_share_by_pop_group": [
+    {
+      "group_popular": 1,
+      "count": 1363,
+      "mean": 0.17952316081248343
+    },
+    {
+      "group_popular": 2,
+      "count": 1323,
+      "mean": 0.17322695100609298
+    },
+    {
+      "group_popular": 3,
+      "count": 1191,
+      "mean": 0.1773292500367926
+    },
+    {
+      "group_popular": 4,
+      "count": 945,
+      "mean": 0.18740390360279102
+    }
+  ]
+}

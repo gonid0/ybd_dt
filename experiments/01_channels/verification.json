@@ -1,0 +1,8 @@
+{
+  "selection": "hash(uid)%200=0 AND hash(uid)%20=0",
+  "events": 189491,
+  "users_with_events": 44,
+  "eligible_users": 35,
+  "python_diff_pp": -0.08683154504653641,
+  "sql_diff_pp": -0.08683154504653719
+}

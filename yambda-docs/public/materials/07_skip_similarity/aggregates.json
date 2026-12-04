@@ -1,0 +1,163 @@
+{
+  "counts": {
+    "candidates": 407348,
+    "first_ties": 1259,
+    "valid_first": 406089,
+    "cohort_end": 23328000,
+    "skips": 71533,
+    "no_next": 364,
+    "ambiguous_next": 15881,
+    "chosen": 55288,
+    "users_with_skips": 389,
+    "needed_track_ids": 39193,
+    "independently_checked": 698,
+    "history_tracks": 333706,
+    "top_cutoff": 3338
+  },
+  "embeddings_path": "/Users/dudberoll/Downloads/embeddings.parquet",
+  "embeddings_available": true,
+  "embeddings": {
+    "rows": 7721749,
+    "unique_ids": 7721749,
+    "row_groups": 30,
+    "schema": "item_id: uint32\nembed: large_list<element: double>\n  child 0, element: double\nnormalized_embed: large_list<element: double>\n  child 0, element: double",
+    "found_track_ids": 37667,
+    "dimensions": 128
+  },
+  "analysis": {
+    "both_embeddings": 51512,
+    "coverage": 0.9317030820431197,
+    "missing_start": 2050,
+    "missing_next": 1863,
+    "missing_both": 137,
+    "covered_over_half": 12947,
+    "uncovered_over_half": 880,
+    "users": 382,
+    "cutoffs": [
+      0.17273967433648946,
+      0.34457972939722203,
+      0.551647821765249
+    ],
+    "quartiles": [
+      {
+        "quartile": 1,
+        "pairs": 12878,
+        "over_half": 3375,
+        "rate": 0.26207485634415284,
+        "cosine_min": -0.20586767567324327,
+        "cosine_max": 0.17273641596995404,
+        "popularity_seen": 10146,
+        "popularity_top": 4245,
+        "popularity_median_prior_listens": 250.0
+      },
+      {
+        "quartile": 2,
+        "pairs": 12878,
+        "over_half": 3200,
+        "rate": 0.24848578971890045,
+        "cosine_min": 0.17274076045866793,
+        "cosine_max": 0.3445781722020995,
+        "popularity_seen": 9934,
+        "popularity_top": 3849,
+        "popularity_median_prior_listens": 221.0
+      },
+      {
+        "quartile": 3,
+        "pairs": 12878,
+        "over_half": 3180,
+        "rate": 0.24693275353315733,
+        "cosine_min": 0.3445812865923445,
+        "cosine_max": 0.5516455028700187,
+        "popularity_seen": 9654,
+        "popularity_top": 3723,
+        "popularity_median_prior_listens": 212.0
+      },
+      {
+        "quartile": 4,
+        "pairs": 12878,
+        "over_half": 3192,
+        "rate": 0.2478645752446032,
+        "cosine_min": 0.5516547784509398,
+        "cosine_max": 0.9974753764920555,
+        "popularity_seen": 9253,
+        "popularity_top": 3272,
+        "popularity_median_prior_listens": 181.0
+      }
+    ],
+    "main": {
+      "extreme_users": 377,
+      "pooled_difference": -0.014210281099549638,
+      "pooled_ci": [
+        -0.03701848168042443,
+        0.008850359180479855
+      ],
+      "paired_users": 332,
+      "paired_pairs": [
+        12858,
+        12700
+      ],
+      "paired_rates": [
+        0.38209006756136304,
+        0.35142695412088437
+      ],
+      "paired_difference": -0.0306631134404786,
+      "paired_ci": [
+        -0.0566730066473988,
+        -0.004082303802935046
+      ],
+      "paired_positive": 133,
+      "paired_equal": 30
+    },
+    "within_30m_pairs": 48081,
+    "within_30m_quartiles": [
+      {
+        "quartile": 1,
+        "pairs": 11921,
+        "over_half": 2927,
+        "rate": 0.24553309286133715
+      },
+      {
+        "quartile": 2,
+        "pairs": 12023,
+        "over_half": 2781,
+        "rate": 0.23130666223072444
+      },
+      {
+        "quartile": 3,
+        "pairs": 12075,
+        "over_half": 2817,
+        "rate": 0.23329192546583852
+      },
+      {
+        "quartile": 4,
+        "pairs": 12062,
+        "over_half": 2814,
+        "rate": 0.23329464433758912
+      }
+    ],
+    "within_30m": {
+      "extreme_users": 374,
+      "pooled_difference": -0.01223844852374803,
+      "pooled_ci": [
+        -0.03556754318841383,
+        0.011714284296208872
+      ],
+      "paired_users": 316,
+      "paired_pairs": [
+        11895,
+        11883
+      ],
+      "paired_rates": [
+        0.35443875716843715,
+        0.3316144236774206
+      ],
+      "paired_difference": -0.02282433349101672,
+      "paired_ci": [
+        -0.05262725995975833,
+        0.005993489426944826
+      ],
+      "paired_positive": 131,
+      "paired_equal": 36
+    }
+  }
+}
